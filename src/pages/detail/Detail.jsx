@@ -38,12 +38,13 @@ const Detail = () => {
             if(item && !itemDetails){
                 axios.get(`https://api.collectapi.com/imdb/imdbSearchById?movieId=${item.imdb_id}`,{
                     headers:{
-                        authorization: "apikey 2d1VKwmNFajkXf4C9M5JOw:4lN1amOLSXwjRIQc1nrtVS"
+                        authorization: `apikey ${import.meta.env.VITE_COLLECTAPI_KEY}`
                     }
                 })
                 .then(res=>{
                     setItemDetails(res.data.result);
                 })
+                .catch(()=>setItemDetails([]))
             }
         }
         else{
@@ -53,12 +54,13 @@ const Detail = () => {
                         const response = await tmdbApi.getImdb(id);
                         axios.get(`https://api.collectapi.com/imdb/imdbSearchById?movieId=${response.imdb_id}`,{
                         headers:{
-                            authorization: "apikey 2d1VKwmNFajkXf4C9M5JOw:4lN1amOLSXwjRIQc1nrtVS"
+                            authorization: `apikey ${import.meta.env.VITE_COLLECTAPI_KEY}`
                         }
                         })
                         .then(res=>{
                             setItemDetails(res.data.result);
                         })
+                .catch(()=>setItemDetails([]))
                     }
                     catch(err){
                         setItemDetails([])
