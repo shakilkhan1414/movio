@@ -4,6 +4,8 @@
 
 <br/>
 
+<a href="https://movio.shakildev.com"><img src="https://img.shields.io/badge/Live%20demo-movio.shakildev.com-3ddc84?style=for-the-badge&labelColor=0a111e" alt="Live demo"/></a>
+
 <img src="https://img.shields.io/badge/React-18-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React 18"/>
 <img src="https://img.shields.io/badge/Vite-4-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite 4"/>
 <img src="https://img.shields.io/badge/React%20Router-6-CA4245?style=flat-square&logo=reactrouter&logoColor=white" alt="React Router 6"/>
@@ -14,6 +16,10 @@
 </div>
 
 **Movio** is a React app for discovering movies and TV shows. It uses **The Movie Database (TMDB) API** to show trending titles, trailers, cast and similar titles, and adds **IMDb, Rotten Tomatoes and Metacritic** ratings on each detail page.
+
+<p align="center">
+  <a href="https://movio.shakildev.com"><img src=".github/assets/screenshot-home.webp" width="100%" alt="Movio home page"/></a>
+</p>
 
 ## ✨ Features
 
